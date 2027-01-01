@@ -43,7 +43,7 @@ class SilenceApiData:
             return status
 
         def decode_boolean(value):
-            if value == 'True' or value == 'true':
+            if str(value).lower() == 'true':
                 return 1
             return 0
         
